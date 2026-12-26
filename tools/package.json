@@ -1,0 +1,13 @@
+{
+  "name": "carbon-egui-tools",
+  "private": true,
+  "type": "commonjs",
+  "description": "Generators that derive Rust sources from the official @carbon/* npm packages.",
+  "dependencies": {
+    "@carbon/colors": "11.62.0",
+    "@carbon/icons": "11.92.0",
+    "@carbon/layout": "11.63.0",
+    "@carbon/themes": "11.86.0",
+    "@carbon/type": "11.71.0"
+  }
+}

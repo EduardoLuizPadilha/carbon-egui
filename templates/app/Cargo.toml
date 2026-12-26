@@ -1,0 +1,16 @@
+[package]
+name = "my-app"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+
+[dependencies]
+# Path to this repository (adjust), or: carbon-egui = { git = "https://github.com/<you>/carbon-egui" }
+carbon-egui = { path = "../.." }
+egui = "0.36.2"
+eframe = { version = "0.36.2", default-features = false, features = ["wgpu", "default_fonts", "x11", "wayland", "accesskit"] }
+
+[profile.dev]
+opt-level = 1
+[profile.dev.package."*"]
+opt-level = 2

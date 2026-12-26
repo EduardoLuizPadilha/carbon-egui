@@ -1,0 +1,24 @@
+[package]
+name = "carbon-egui"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95"
+description = "IBM Carbon Design System for egui: tokens, themes, widgets, icons, docking and app shell for professional desktop software."
+license = "Apache-2.0"
+readme = "README.md"
+keywords = ["egui", "gui", "carbon", "design-system", "desktop"]
+categories = ["gui"]
+
+[features]
+default = ["app"]
+# Enables `carbon_egui::app` (eframe + wgpu bootstrap). Disable if you host egui yourself.
+app = ["dep:eframe"]
+
+[dependencies]
+egui = "0.36.2"
+egui_extras = { version = "0.36.2", default-features = false, features = ["svg"] }
+egui_dock = "0.21.1"
+eframe = { version = "0.36.2", default-features = false, features = ["wgpu", "default_fonts", "x11", "wayland", "accesskit"], optional = true }
+
+[dev-dependencies]
+egui_kittest = { version = "0.36.2", features = ["wgpu", "snapshot", "eframe"] }
